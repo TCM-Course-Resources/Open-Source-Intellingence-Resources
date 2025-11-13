@@ -135,8 +135,6 @@ Voter Records - https://www.voterrecords.com
 
 TrueCaller - https://www.truecaller.com/
 
-CallerID Test - https://calleridtest.com/
-
 Infobel - https://infobel.com/
 
 ### Social Media OSINT
