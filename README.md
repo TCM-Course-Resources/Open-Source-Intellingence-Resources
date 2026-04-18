@@ -187,6 +187,8 @@ Virus Total - https://www.virustotal.com/
 
 Visual Ping - https://visualping.io/
 
+Snaplert - https://snaplert.com/ (Track website changes with AI-powered visual diffs and before/after screenshot alerts)
+
 Back Link Watch - http://backlinkwatch.com/index.php
 
 View DNS - https://viewdns.info/
