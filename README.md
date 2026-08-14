@@ -153,6 +153,8 @@ Mentionmapp - https://mentionmapp.com/
 
 Tweetbeaver - https://tweetbeaver.com/
 
+Xquik - https://github.com/Xquik-dev/x-twitter-scraper
+
 Spoonbill.io - http://spoonbill.io/
 
 Tinfoleak - https://tinfoleak.com/
